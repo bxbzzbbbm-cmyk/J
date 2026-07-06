@@ -1,0 +1,6 @@
+name = "pin-lock-url-shortener"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+ENV = "production"
